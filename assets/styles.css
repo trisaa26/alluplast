@@ -147,7 +147,7 @@ header .navbar-nav .nav-item .orange-link:hover {
 }
 
 .bg-hero {
-  background-image: url("/assets/img/hero-section-background-image.png");
+  background-image: url("img/hero-section-background-image.png");
 }
 
 .hero-section .above-title {
@@ -1092,11 +1092,11 @@ header .navbar-nav .nav-item .orange-link:hover {
 }
 
 .accordion-button::after {
-  background-image: url("/assets/img/faq-accordion-icon.png") !important;
+  background-image: url("img/faq-accordion-icon.png") !important;
 }
 
 .accordion-button:not(.collapsed)::after {
-  background-image: url("/assets/img/faq-accordion-icon.png") !important;
+  background-image: url("img/faq-accordion-icon.png") !important;
 }
 
 footer {
